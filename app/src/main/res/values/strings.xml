@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">VK HW 2</string>
+    <string name="error_title">Не удалось загрузить данные</string>
+    <string name="error_retry">Повторить</string>
+    <string name="footer_error">Не удалось загрузить ещё</string>
+    <string name="gif_content_description">Анимированное изображение №%1$d</string>
+    <string name="notification_channel_name">Нажатия на картинки</string>
+    <string name="notification_title">Выбрана картинка</string>
+    <string name="notification_text">Порядковый номер в списке: %1$d</string>
+    <string name="http_cache_dir" translatable="false">http_cache</string>
+</resources>

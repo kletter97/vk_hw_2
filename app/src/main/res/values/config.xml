@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="page_size">30</integer>
+    <integer name="prefetch_distance">6</integer>
+    <integer name="http_cache_size_mb">10</integer>
+    <integer name="http_cache_max_age_seconds">600</integer>
+</resources>
